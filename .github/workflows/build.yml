@@ -10,7 +10,7 @@ jobs:
           distribution: temurin
           java-version: '25'
       - run: unzip -q -o 'uranium*.zip'
-      - run: chmod +x gradlew && ./gradlew build
+      - run: chmod +x gradlew && ./gradlew build --no-configuration-cache
         working-directory: uranium-launcher/client
       - uses: actions/upload-artifact@v7
         with:
